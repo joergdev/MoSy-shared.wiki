@@ -1,3 +1,1 @@
-MockSystem Features:
-
-- ...
+Welcome
